@@ -1,8 +1,9 @@
-# How to use Pigeon simulator
+Falcon-A, a three-priority queue scheduler optimized based on Pigeon.
+# How to use Falcon-A simulator
 
 ## File Structure
 The Pigeon simulator includes 9 files
-+ pigeon.cpp       -----the main program of pigeon.
++ falcon-A.cpp       -----the main program of pigeon.
 + job.h            -----the parameter set up head file
 + WORK.h           -----the class of a workerMASTER.h         -----the class of a master
 + DIST.h           -----the class of a distributor
@@ -15,9 +16,9 @@ The Pigeon simulator includes 9 files
 The following instructions are on how to complile and run the simulator, different systems may be different.
 The above 8 files can be complied as 
 ```bash
-g++ pigeon.cpp -lm -o pigeon
+g++ falcon-A.cpp -lm -o falcon
 ```
-pigeon is a complied file, can be run as `./pigeon`
+pigeon is a complied file, can be run as `./falcon`
 
 Using cal_result.cpp compile: 
 ```bash
@@ -30,4 +31,4 @@ Use python to generate the data.`pigeon_data.py` can generate pigeon data withou
 
 ## Contact
 - Zhijun Wang <zhijun.wang@uta.edu> before updating pigeon
-- Jinzong Mo <moojinzg@gmail.com> after updating pigeon
+- Jinzong Mo <moojinzg@gmail.com> after updating pigeon, e.g. Falcon/Falcon-A
